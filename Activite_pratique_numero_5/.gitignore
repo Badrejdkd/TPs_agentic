@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.langgraph_api/
+B_langgraph/.chroma_agentic_rag/
+D_sav/data/index/
+D_sav/data/_figures/

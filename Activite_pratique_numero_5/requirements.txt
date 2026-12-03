@@ -1,0 +1,36 @@
+# --- Installer d'abord PyTorch avec CUDA (pour CLIP, partie D) ---
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+
+# LangChain v1 / LangGraph
+langchain>=1.0
+langchain-core>=1.0
+langgraph>=1.0
+langchain-ollama>=1.0
+langchain-text-splitters
+langchain-community          # DuckDuckGo, PyMuPDFLoader
+langchain-experimental       # PythonREPLTool
+langchain-tavily             # Tavily (clé TAVILY_API_KEY)
+ddgs                         # moteur DuckDuckGo
+langchain-chroma
+chromadb
+
+# MCP
+mcp>=1.24,<2.0
+langchain-mcp-adapters
+anyio
+
+# LangGraph Studio (langgraph dev)
+langgraph-cli[inmem]
+
+# RAG multimodal (partie D)
+pymupdf
+open_clip_torch
+pillow
+numpy
+
+# Génération des données fictives, interface, notebooks
+reportlab
+matplotlib
+streamlit
+python-dotenv
+ipykernel
